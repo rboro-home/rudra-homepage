@@ -36,6 +36,15 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="join calm">
+        <div>
+          <h2>Time to be still</h2>
+          <p>Sessions can close with a short guided meditation. Close your eyes, breathe, and rest for a moment with everyone else in the room.</p>
+          <Link className="outline dark" href="/booking">Book a session</Link>
+        </div>
+        <img src="/media/still.webp" alt="People sitting together with their eyes closed, meditating at our Milton Keynes evening" loading="lazy" />
+      </section>
+
       <section className="offer">
         <h2>What we offer</h2>
         <div className="quad">

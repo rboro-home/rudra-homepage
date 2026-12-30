@@ -7,7 +7,7 @@ export default function Booking() {
       <div className="band"><h1>Book us</h1><p>A £101 deposit reserves your date. Send a request, and we’ll confirm the details and full pricing with you before you pay.</p></div>
       <section className="wrap split">
         <BookingForm />
-        <aside><img src="/media/wokingham.webp" alt="Three musicians singing with guitar and djembe" /><h2>What a session includes</h2>
+        <aside><img src="/media/wokingham.webp" alt="A guitarist singing beside a djembe player" /><h2>What a session includes</h2>
           <ul>{session.map(([t, d, x]) => <li key={t}><strong>{t}</strong>, {d}<br /><small>{x}</small></li>)}</ul></aside>
       </section>
     </>

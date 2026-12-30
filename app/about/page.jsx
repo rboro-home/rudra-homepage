@@ -17,7 +17,7 @@ export default function About() {
           <p>A community interest company, or CIC, is a type of limited company that exists to benefit the community. It is overseen by the Regulator of Community Interest Companies, and its assets are locked to its community purpose.</p>
           <div className="actions"><Link className="pill" href="/contact">Contact us</Link><Link className="outline dark" href="/events">See our events</Link></div>
         </div>
-        <img src="/media/still.webp" alt="People seated together in a hall, listening" />
+        <img src="/media/kent.webp" alt="A smiling crowd of all ages waving at the Kent evening" />
       </section>
     </>
   );
