@@ -7,7 +7,7 @@ import Link from 'next/link';
 import Header from '../components/Header';
 import { links, nav } from '../lib/content';
 
-const description = 'Rudra Harmony is a UK community interest company bringing people together through bhajan, sacred chants, Sufi song and music therapy.';
+const description = 'Rudra Harmony is a UK community interest company bringing people together through bhajan, sacred chants, Sufi song and singing for wellbeing.';
 export const metadata = {
   metadataBase: new URL('https://rudraharmony.com'),
   title: { default: 'Rudra Harmony CIC: healing through harmony', template: '%s | Rudra Harmony' },
