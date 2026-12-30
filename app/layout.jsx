@@ -34,7 +34,7 @@ export default function Layout({ children }) {
             <nav aria-label="Social"><a href={links.instagram}>Instagram</a><a href={links.facebook}>Facebook group</a></nav>
           </div>
           <p className="foot-about">Rudra Harmony CIC is a community interest company: a limited company that exists to benefit the community.</p>
-          <small>© {new Date().getFullYear()} Rudra Harmony CIC, United Kingdom</small>
+          <small>© {new Date().getFullYear()} Rudra Harmony CIC. Registered in England and Wales, company number 17358062.</small>
         </footer>
       </body>
     </html>
