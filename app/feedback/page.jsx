@@ -11,7 +11,7 @@ export default function Feedback() {
           <label>Rating<select name="rating" defaultValue="5"><option value="5">5, excellent</option><option value="4">4, very good</option><option value="3">3, good</option><option value="2">2, okay</option><option value="1">1, needs improvement</option></select></label>
           <Field label="What touched your heart most?" name="message" rows={7} />
         </Form>
-        <aside><img src="/media/joy.webp" alt="People on their feet for the last chant" /></aside>
+        <aside><img src="/media/hall.webp" alt="A singer and musicians in a village hall" /></aside>
       </section>
     </>
   );

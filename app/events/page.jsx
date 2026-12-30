@@ -11,7 +11,7 @@ export default function Events() {
   const past = events.filter((e) => !next.includes(e));
   return (
     <>
-      <div className="band"><h1>Events</h1><p>Immersive evenings of mantra, meditation, sacred music and heartfelt community connection.</p></div>
+      <div className="band"><h1>Events</h1><p>Friendly evenings of live music and group singing. Everyone is welcome.</p></div>
       <section className="wrap">
         {next.length ? next.map((e) => (
           <article className="next" key={e.title + e.date}>

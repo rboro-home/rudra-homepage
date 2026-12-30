@@ -2,19 +2,20 @@ import '@fontsource/rozha-one/latin.css';
 import '@fontsource/rozha-one/latin-ext.css';
 import '@fontsource/mukta/latin-400.css';
 import '@fontsource/mukta/latin-600.css';
+import '@fontsource/mukta/latin-700.css';
 import './globals.css';
 import Link from 'next/link';
 import Header from '../components/Header';
 import { links, nav } from '../lib/content';
 
-const description = 'Rudra Harmony is a UK community interest company bringing people together through bhajan, sacred chants, Sufi song and singing for wellbeing.';
+const description = 'Rudra Harmony is a UK community interest company bringing communities together and supporting wellbeing through music and group singing.';
 export const metadata = {
   metadataBase: new URL('https://rudraharmony.com'),
-  title: { default: 'Rudra Harmony CIC: come sing with us', template: '%s | Rudra Harmony' },
+  title: { default: 'Rudra Harmony CIC: bringing communities together through music', template: '%s | Rudra Harmony' },
   description,
   openGraph: { title: 'Rudra Harmony CIC', description, images: ['/media/group.webp'], locale: 'en_GB', type: 'website' },
 };
-export const viewport = { themeColor: '#2B1D6B' };
+export const viewport = { themeColor: '#233E99' };
 
 export default function Layout({ children }) {
   return (
@@ -29,9 +30,10 @@ export default function Layout({ children }) {
             <p className="foot-line">Supporting wellbeing,<br />bringing people together.</p>
           </div>
           <div className="foot-row">
-            <nav aria-label="Footer">{nav.map(([h, l]) => <Link key={h} href={h}>{l}</Link>)}<Link href="/booking">Book us</Link></nav>
+            <nav aria-label="Footer">{nav.map(([h, l]) => <Link key={h} href={h}>{l}</Link>)}<Link href="/booking">Book us</Link><Link href="/feedback">Give feedback</Link></nav>
             <nav aria-label="Social"><a href={links.instagram}>Instagram</a><a href={links.facebook}>Facebook group</a></nav>
           </div>
+          <p className="foot-about">Rudra Harmony CIC is a community interest company: a limited company that exists to benefit the community.</p>
           <small>© {new Date().getFullYear()} Rudra Harmony CIC, United Kingdom</small>
         </footer>
       </body>
