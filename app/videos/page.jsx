@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import ReelEmbed from '../../components/ReelEmbed';
 import { links, reels, testimonialReel, testimonials } from '../../lib/content';
 export const metadata = { title: 'Videos' };
@@ -25,6 +26,7 @@ export default function Videos() {
           </div>
         </section>
         <div className="actions"><a className="pill" href={links.instagram}>More on Instagram</a></div>
+        <p className="ask-remove">In a video and want it taken down? <Link href="/removal-request">Ask us to remove it</Link>.</p>
       </section>
     </>
   );

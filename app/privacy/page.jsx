@@ -1,63 +1,22 @@
 import Link from 'next/link';
-export const metadata = { title: 'Privacy notice', robots: { index: false } };
-// DRAFT. Every <mark> needs checking or filling in before this page goes live.
+export const metadata = { title: 'Privacy notice' };
 export default function Privacy() {
   return (
     <>
-      <div className="band"><h1>Privacy notice</h1><p>What we do with your personal information, and the choices you have.</p></div>
+      <div className="band"><h1>Privacy notice</h1><p>What we do with your details, and the choices you have.</p></div>
       <section className="wrap notice">
-        <p className="draft"><strong>Draft for checking.</strong> Highlighted parts need confirming or filling in before this is published.</p>
-
-        <h2>Who we are</h2>
-        <p>Rudra Harmony CIC is responsible for the information you give us. We are a community interest company registered in England and Wales, company number 17358062. Our registered office is <mark>[registered office address]</mark>.</p>
-        <p>For anything about your information, email <mark>[email address]</mark> or use our <Link href="/contact">contact form</Link>. <mark>[Name or role]</mark> looks after these requests.</p>
-
-        <h2>What we collect, and why</h2>
-        <div className="scroll"><table>
-          <thead><tr><th>When you</th><th>We collect</th><th>We use it to</th><th>Our legal reason</th></tr></thead>
-          <tbody>
-            <tr><td>Send a message</td><td>Name, email, your message</td><td>Reply to you</td><td>Legitimate interests: answering people who contact us</td></tr>
-            <tr><td>Ask to book us</td><td>Name, email, phone if you give it, date, venue or town, notes</td><td>Arrange the session and the deposit</td><td>Contract: steps you ask us to take before booking, and then the booking itself</td></tr>
-            <tr><td>Share feedback</td><td>Name, email, event, rating, comments</td><td>Improve our evenings</td><td>Legitimate interests: learning what works</td></tr>
-            <tr><td>Come to an event</td><td><mark>Photos and video of the evening</mark></td><td><mark>Show our work on this website and social media</mark></td><td><mark>Legitimate interests, or consent where someone is the main subject</mark></td></tr>
-          </tbody>
-        </table></div>
-        <p>You don’t have to give us any of this, but we can’t reply or arrange a booking without your name and email. Please don’t include health or other sensitive details in the forms.</p>
-        <p>We won’t publish your feedback with your name unless you say we can. We don’t sell your information or use it for automated decisions. <mark>We don’t add you to a mailing list unless you ask.</mark></p>
-
-        <h2>Photos and video</h2>
-        <p><mark>We tell people when we are filming. If you would rather not appear, tell one of us on the night. If you or your child are in a picture you’d like taken down, contact us and we will remove it from this website and our own social media pages.</mark></p>
-
-        <h2>Who can see it</h2>
-        <ul>
-          <li><mark>The directors and volunteers who run Rudra Harmony</mark>, when they need it to help you.</li>
-          <li>Vercel, which hosts this website and passes the forms to us.</li>
-          <li>Our email provider, <mark>[Gmail, Outlook or other]</mark>, which receives and stores the messages.</li>
-          <li><mark>Our payment provider, if you pay a deposit by card. We never see your full card number.</mark></li>
-          <li>The authorities, if the law requires it.</li>
-        </ul>
-
-        <h2>Information sent outside the UK</h2>
-        <p>Vercel is based in the United States, so your message passes through servers there. <mark>This is protected by the UK-approved data transfer terms in our contract with Vercel.</mark></p>
-
-        <h2>How long we keep it</h2>
-        <ul>
-          <li>Messages: <mark>12 months after our last reply</mark>.</li>
-          <li>Bookings and payments: <mark>6 years after the end of the financial year, for our accounts</mark>.</li>
-          <li>Feedback: <mark>2 years</mark>.</li>
-        </ul>
-        <p>After that we delete it.</p>
-
+        <h2>How we use your details</h2>
+        <p>Rudra Harmony CIC (company number 17358062) uses the details you send through this website to reply to you, arrange bookings and improve our evenings. We do this because you’ve asked us to arrange a booking, or because we have a legitimate interest in answering messages and learning from feedback.</p>
+        <p>The people who run Rudra Harmony see your details, along with the companies that provide our website and email. Some of their servers are outside the UK. We never sell your details.</p>
+        <h2>How long we keep them</h2>
+        <p>We keep your details for as long as we need them for your enquiry, your booking or our records. If you’d like them deleted sooner, <Link href="/removal-request">send us a request</Link>. We may have to keep some booking and payment records by law.</p>
+        <h2>Photos and videos</h2>
+        <p>We take photos and videos at our events and share them on this website and social media. If you or your child appear in one and you’d like it taken down, <Link href="/removal-request">ask us to remove it</Link>.</p>
         <h2>Your rights</h2>
-        <p><strong>You can object at any time</strong> to us using your information where our legal reason is legitimate interests.</p>
-        <p>You can also ask us to give you a copy of your information, correct it, delete it, limit how we use it, or pass it to someone else. If we rely on your consent, you can withdraw it. It’s free, and we will reply within one month.</p>
-
+        <p>You can ask to see, correct, delete or move your details, or ask us to limit how we use them. <strong>You can object to us using them at any time.</strong> Use the <Link href="/removal-request">request page</Link> for any of these. If you’re unhappy with our answer, you can complain to the Information Commissioner’s Office at <a href="https://ico.org.uk/make-a-complaint/">ico.org.uk</a>.</p>
         <h2>Cookies</h2>
-        <p>This website doesn’t set cookies or track you. The testimonial video on our <Link href="/videos">Videos page</Link> comes from Instagram. It loads only if you press the button, and Instagram may then set its own cookies.</p>
-
-        <h2>If you’re unhappy</h2>
-        <p>Please tell us first, so that we can put it right. You can also complain to the Information Commissioner’s Office at <a href="https://ico.org.uk/make-a-complaint/">ico.org.uk/make-a-complaint</a>.</p>
-        <p>Last updated: <mark>[date published]</mark></p>
+        <p>This website doesn’t set cookies. If you choose to load the Instagram video on our <Link href="/videos">Videos page</Link>, Instagram may set its own.</p>
+        <p className="form-note">Last updated 30 December 2026</p>
       </section>
     </>
   );
