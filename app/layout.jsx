@@ -10,7 +10,7 @@ import { links, nav } from '../lib/content';
 const description = 'Rudra Harmony is a UK community interest company bringing people together through bhajan, sacred chants, Sufi song and singing for wellbeing.';
 export const metadata = {
   metadataBase: new URL('https://rudraharmony.com'),
-  title: { default: 'Rudra Harmony CIC: healing through harmony', template: '%s | Rudra Harmony' },
+  title: { default: 'Rudra Harmony CIC: come sing with us', template: '%s | Rudra Harmony' },
   description,
   openGraph: { title: 'Rudra Harmony CIC', description, images: ['/media/group.webp'], locale: 'en_GB', type: 'website' },
 };
@@ -26,7 +26,7 @@ export default function Layout({ children }) {
         <footer className="foot">
           <div className="foot-top">
             <img src="/media/logo.webp" width="900" height="374" alt="Rudra" loading="lazy" />
-            <p className="foot-line">Better mental health,<br />stronger communities.</p>
+            <p className="foot-line">Supporting wellbeing,<br />bringing people together.</p>
           </div>
           <div className="foot-row">
             <nav aria-label="Footer">{nav.map(([h, l]) => <Link key={h} href={h}>{l}</Link>)}<Link href="/booking">Book us</Link></nav>

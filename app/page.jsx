@@ -17,7 +17,7 @@ export default function Home() {
         <HeroVideo />
         <div className="hero-text">
           <h1>You are not alone. Come&nbsp;sing with us.</h1>
-          <p>Evenings of chanting, kirtan and devotion, for gatherings, homes and spiritual spaces.</p>
+          <p>Evenings of chanting, kirtan and devotional song. Everyone is welcome, of any faith or none.</p>
           <div className="actions"><Link className="pill" href="/booking">Book us</Link><Link className="outline" href="/events">See events</Link></div>
         </div>
       </section>
@@ -26,9 +26,9 @@ export default function Home() {
 
       <section className="about">
         <div className="about-text">
-          <h2>Healing through harmony</h2>
-          <p className="lead">Rudra Harmony is a UK-registered community interest company, working for mental health and wellness through the power of music.</p>
-          <p>We share Vedic chanting and devotional singing, guided by voice, rhythm and everyone in the room. As chants are repeated together, individual voices dissolve into a shared resonance, creating unity, grounding and deep presence.</p>
+          <h2>Finding harmony together</h2>
+          <p className="lead">Rudra Harmony is a UK-registered community interest company, supporting wellbeing and bringing communities together through music.</p>
+          <p>Our music is rooted in Indian devotional traditions and open to all. We share Vedic chanting and devotional singing, guided by voice, rhythm and everyone in the room. As chants are repeated together, individual voices dissolve into a shared resonance, creating unity, grounding and deep presence.</p>
           <p>These are not performances to observe. They are rituals to enter, held with reverence and respect for tradition.</p>
         </div>
         <div className="circles">
@@ -64,7 +64,7 @@ export default function Home() {
         <img src="/media/dawn.webp" alt="Artwork: dawn over a waterfall, with Shiva’s face in the clouds" loading="lazy" />
         <div>
           <h2>Sound is a living force</h2>
-          <p className="lead">In the Vedic tradition, Sanskrit mantras are ancient vibrational formulas. Through precise tone, rhythm and repetition, they align breath, awareness and devotion.</p>
+          <p className="lead">In the Vedic tradition, Sanskrit mantras are ancient vibrational formulas. Through precise tone, rhythm and repetition, they are said to align breath, awareness and devotion.</p>
           <p>We draw on those mantras and on bhajans, songs for the divine. You don’t need to know the words. They go up on the screen, and the room carries you.</p>
         </div>
       </section>

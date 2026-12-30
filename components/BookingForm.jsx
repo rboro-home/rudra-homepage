@@ -56,7 +56,7 @@ export default function BookingForm() {
       <fieldset><legend>Add to your evening</legend>
         {Tick({ on: homa, set: setHoma, title: 'Tryambakam Homa', price: 'Free', text: 'A 45-minute fire offering before the singing.' })}
         {Tick({ on: meditation, set: setMeditation, title: 'Guided meditation', price: 'Free', text: '15 minutes to close. Highly recommended.' })}
-        {Tick({ on: abhishek, set: setAbhishek, title: 'Rudra Abhishek', price: `£${prices.abhishek}`, text: 'A traditional Vedic offering to Lord Rudra (Shiva), for purification, protection and inner transformation. Takes about an hour on its own.' })}
+        {Tick({ on: abhishek, set: setAbhishek, title: 'Rudra Abhishek', price: `£${prices.abhishek}`, text: 'A traditional Vedic offering to Lord Rudra (Shiva), traditionally performed for purification, protection and inner transformation. Takes about an hour on its own.' })}
       </fieldset>
       <fieldset><legend>Your details</legend>
         <div className="two"><Field label="Name" name="name" autoComplete="name" /><Field label="Email" name="email" type="email" autoComplete="email" /></div>
