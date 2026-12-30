@@ -1,3 +1,4 @@
+import ReelEmbed from '../../components/ReelEmbed';
 import { links, reels, testimonialReel, testimonials } from '../../lib/content';
 export const metadata = { title: 'Videos' };
 export default function Videos() {
@@ -17,7 +18,7 @@ export default function Videos() {
           <p>People who have come to our evenings share their experiences.</p>
           <div className="said-row">
             <div>
-              <iframe src={`${testimonialReel}embed/`} title="Testimonial reel: people talk about our evenings" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowFullScreen />
+              <ReelEmbed url={testimonialReel} />
               <a href={testimonialReel}>Watch on Instagram</a>
             </div>
             <div className="quotes">{testimonials.map((q) => <blockquote key={q}>“{q}”</blockquote>)}</div>

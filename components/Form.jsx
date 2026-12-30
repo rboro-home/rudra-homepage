@@ -1,4 +1,5 @@
 'use client';
+import Link from 'next/link';
 import { useState } from 'react';
 import { links } from '../lib/content';
 
@@ -25,6 +26,7 @@ export default function Form({ action, button, done, children, extra = {}, check
       {children}
       <label className="trap" aria-hidden="true">Website<input name="website" tabIndex={-1} autoComplete="off" /></label>
       {error && <p className="form-error" role="alert">{error === 'down' ? <>That didn’t send. Your text is still here, so try again, or message us on <a href={links.instagram}>Instagram</a>.</> : error}</p>}
+      <p className="form-note">We use your details only to deal with this request. See our <Link href="/privacy">privacy notice</Link>.</p>
       <button className="pill" disabled={state === 'sending'}>{state === 'sending' ? 'Sending' : button}</button>
     </form>
   );

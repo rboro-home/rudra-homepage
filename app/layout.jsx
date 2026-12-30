@@ -30,7 +30,7 @@ export default function Layout({ children }) {
             <p className="foot-line">Supporting wellbeing,<br />bringing people together.</p>
           </div>
           <div className="foot-row">
-            <nav aria-label="Footer">{nav.map(([h, l]) => <Link key={h} href={h}>{l}</Link>)}<Link href="/booking">Book us</Link><Link href="/feedback">Give feedback</Link></nav>
+            <nav aria-label="Footer">{nav.map(([h, l]) => <Link key={h} href={h}>{l}</Link>)}<Link href="/booking">Book us</Link><Link href="/feedback">Give feedback</Link><Link href="/privacy">Privacy</Link></nav>
             <nav aria-label="Social"><a href={links.instagram}>Instagram</a><a href={links.facebook}>Facebook group</a></nav>
           </div>
           <p className="foot-about">Rudra Harmony CIC is a community interest company: a limited company that exists to benefit the community.</p>
