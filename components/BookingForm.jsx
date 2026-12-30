@@ -58,7 +58,7 @@ export default function BookingForm() {
         <div className="two"><Field label="Phone" name="phone" type="tel" required={false} autoComplete="tel" /><Field label="Venue or town" name="venue" /></div>
         <Field label="Anything we should know" name="message" rows={4} required={false} />
       </fieldset>
-      <p className="total" aria-live="polite"><strong>£{deposit}</strong><span>{nice ? `to reserve ${nice}. ` : 'to reserve your date. '}Nothing to pay now.</span></p>
+      <p className="total" aria-live="polite"><strong>£{deposit}</strong><span>{nice ? `to reserve ${nice}. ` : 'to reserve your date. '}We’ll reach out to you for further details.</span></p>
     </Form>
   );
 }
