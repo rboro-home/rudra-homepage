@@ -1,4 +1,4 @@
-import { links, reels } from '../../lib/content';
+import { links, reels, testimonialReel, testimonials } from '../../lib/content';
 export const metadata = { title: 'Videos' };
 export default function Videos() {
   return (
@@ -12,6 +12,17 @@ export default function Videos() {
         <div className="reels">{reels.map(([f, t, d]) => (
           <figure key={f}><video src={`/video/${f}.mp4`} poster={`/media/poster-${f}.webp`} controls playsInline preload="none" aria-label={t} /><figcaption><h2>{t}</h2><p>{d}</p></figcaption></figure>
         ))}</div>
+        <section className="said" aria-labelledby="said">
+          <h2 id="said">What people say</h2>
+          <p>People who have come to our evenings share their experiences.</p>
+          <div className="said-row">
+            <div>
+              <iframe src={`${testimonialReel}embed/`} title="Testimonial reel: people talk about our evenings" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowFullScreen />
+              <a href={testimonialReel}>Watch on Instagram</a>
+            </div>
+            <div className="quotes">{testimonials.map((q) => <blockquote key={q}>“{q}”</blockquote>)}</div>
+          </div>
+        </section>
         <div className="actions"><a className="pill" href={links.instagram}>More on Instagram</a></div>
       </section>
     </>

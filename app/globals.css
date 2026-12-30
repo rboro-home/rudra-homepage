@@ -128,3 +128,9 @@ fieldset{border:0;margin:0 0 20px;padding:0;display:grid;gap:18px;min-width:0}le
 @media(max-width:560px){.open{grid-template-columns:1fr;gap:26px}.quad{grid-template-columns:1fr}.quad>div{padding:22px 0;border-right:0!important}.quad>div:nth-child(3){border-bottom:2px solid var(--sindoor)}.two{grid-template-columns:1fr}.reels{gap:16px}.reels h2{font-size:1.2rem}.reels p{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .past img[src*="kent"]{object-position:0 50%}
+.said{margin-top:clamp(64px,8vw,110px)}.said>p{margin-top:8px}
+.said-row{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:start;margin-top:32px}
+.said iframe{display:block;width:100%;height:720px;border:1px solid var(--line);background:#fff}.said-row a{display:inline-block;margin-top:12px;font-weight:600}
+.quotes{columns:2;column-gap:28px}.quotes blockquote{break-inside:avoid;margin:0 0 28px;padding-left:20px;border-left:4px solid var(--marigold);font-size:1.2rem;line-height:1.5}
+@media(max-width:1100px){.quotes{columns:1}}
+@media(max-width:900px){.said-row{grid-template-columns:1fr}}
